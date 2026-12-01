@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7c3aed">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Multiplikationsresan</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div class="hero">🚀</div>
+    <h1>Multiplikationsresan</h1>
+    <p>Res från 0:ans tabell till blandade räkneäventyr!</p>
+  </header>
+
+  <section id="home" class="card">
+    <h2>Välj steg</h2>
+    <p class="intro">Steg 0–10 tränar en tabell i taget. Steg 11–15 blandar flera tal.</p>
+    <div id="levelGrid" class="level-grid"></div>
+    <button id="resetBtn" class="secondary">Nollställ framsteg</button>
+  </section>
+
+  <section id="quiz" class="card hidden" aria-live="polite">
+    <div class="topline"><span id="progress"></span><span>⭐ <b id="score">0</b></span></div>
+    <div class="progressbar"><div id="bar"></div></div>
+    <p id="levelName" class="badge"></p>
+    <div class="characters"><span>🧑‍🚀</span><span>🤖</span></div>
+    <h2 id="question" class="question"></h2>
+    <button id="hintBtn" class="hint-button">💡 Visa ledtråd</button>
+    <p id="hint" class="hint hidden"></p>
+    <div id="answers" class="answers"></div>
+    <p id="feedback" class="feedback">🌟 Ta det lugnt och räkna steg för steg.</p>
+    <button id="nextBtn" class="hidden">Nästa fråga →</button>
+    <button id="homeBtn" class="secondary">Till stegkartan</button>
+  </section>
+
+  <section id="finish" class="card hidden">
+    <div class="hero">🏆</div>
+    <h2>Steget är klart!</h2>
+    <p id="result"></p>
+    <button id="nextLevelBtn">Nästa steg →</button>
+    <button id="retryBtn" class="secondary">Gör steget igen</button>
+    <button id="finishHomeBtn" class="secondary">Till stegkartan</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
